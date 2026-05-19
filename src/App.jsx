@@ -6,7 +6,7 @@ import ScreenResultados from './components/ScreenResultados.jsx'
 import ModalTabla from './components/ModalTabla.jsx'
 
 // ─── CONSTANTS ────────────────────────────────────────────────────────
-const TIMER_DURACION = 10
+const TIMER_DURACION = 20
 const TIMER_INTERVALO = 100
 
 // ─── STORAGE ──────────────────────────────────────────────────────────
